@@ -1,0 +1,106 @@
+.header {
+  background-color: #fff;
+  border-bottom: 1px solid #e0e0e0;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 30px;
+  margin-left: 250px;
+  transition: margin-left 0.3s ease;
+}
+
+.title h1 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.userSection {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #e0e0e0;
+}
+
+.userInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.userName {
+  font-size: 18px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.userRole {
+  font-size: 14px;
+  color: #7f8c8d;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    margin-left: 80px;
+    padding: 12px 20px;
+  }
+
+  .title h1 {
+    font-size: 20px;
+  }
+
+  .actions {
+    gap: 20px;
+  }
+
+  .userInfo {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    margin-left: 70px;
+    padding: 10px 15px;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+  }
+
+  .title h1 {
+    font-size: 18px;
+  }
+
+  .actions {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .avatar {
+    width: 36px;
+    height: 36px;
+  }
+}

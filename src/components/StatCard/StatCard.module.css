@@ -1,0 +1,102 @@
+.card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.icon {
+  font-size: 32px;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f0f0;
+  border-radius: 50%;
+}
+
+.trend {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.trend.up {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.trend.down {
+  background-color: #f8d7da;
+  color: #721c24;
+}
+
+.title {
+  font-size: 14px;
+  color: #7f8c8d;
+  font-weight: 500;
+  margin: 0 0 10px 0;
+}
+
+.value {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .card {
+    padding: 15px;
+  }
+
+  .icon {
+    font-size: 28px;
+    width: 45px;
+    height: 45px;
+  }
+
+  .value {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 12px;
+  }
+
+  .icon {
+    font-size: 24px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .title {
+    font-size: 12px;
+  }
+
+  .value {
+    font-size: 20px;
+  }
+
+  .trend {
+    font-size: 11px;
+  }
+}
